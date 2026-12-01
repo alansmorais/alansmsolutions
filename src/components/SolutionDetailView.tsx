@@ -2719,14 +2719,17 @@ export const SolutionDetailView: React.FC<SolutionDetailViewProps> = ({
           {data.ctaDesc}
         </p>
 
-        <button
-          type="button"
-          onClick={() => onOpenContact('business_website', 'custom_quote')}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 hover:scale-[1.01] transition-all relative z-10 shadow-sm"
-        >
-          {data.ctaBtn}
-          <ArrowRight className="w-4 h-4" />
-        </button>
+        {solutionId === 'booking' ? (
+          <a href="https://alansm-booking-preview.pages.dev/?register=1" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 hover:scale-[1.01] transition-all relative z-10 shadow-sm">
+            {currentLang === 'pl' ? 'Rozpocznij 7 dni za darmo' : currentLang === 'en' ? 'Start your 7-day free trial' : currentLang === 'es' ? 'Empieza 7 días gratis' : 'Começar teste grátis por 7 dias'}
+            <ArrowRight className="w-4 h-4" />
+          </a>
+        ) : (
+          <button type="button" onClick={() => onOpenContact('business_website', 'custom_quote')} className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 hover:scale-[1.01] transition-all relative z-10 shadow-sm">
+            {data.ctaBtn}
+            <ArrowRight className="w-4 h-4" />
+          </button>
+        )}
       </section>
     </article>
   );
