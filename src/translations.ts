@@ -78,7 +78,7 @@ export const translations = {
         },
         {
           title: 'Prywatny System Rezerwacji',
-          desc: 'Niezależne zapisy online dla salonów, klinik, dietetyków i ekspertów.',
+          desc: 'Rezerwacje online dla salonów, klinik i specjalistów. Klienci mogą przejść do WhatsApp, a Ty możesz udostępniać link do swojej strony rezerwacji.',
           action: 'light_booking'
         },
         {
@@ -259,7 +259,7 @@ export const translations = {
         deliveryDesc: 'No intermediaries or fees',
         bookingTitle: 'Online Bookings',
         bookingSub: '24/7 Client Scheduling',
-        bookingDesc: 'Automated SMS & WhatsApp',
+        bookingDesc: 'WhatsApp contact and booking links',
         crmTitle: 'CRM & Integrations',
         crmSub: 'Auto-Synchronization',
         crmDesc: 'Payments and Databases'
@@ -289,7 +289,7 @@ export const translations = {
         },
         {
           title: 'Private Booking System',
-          desc: 'Direct reservations and scheduling for salons, clinics, and service professionals.',
+          desc: 'Online booking for salons, clinics, and service professionals. Clients can continue to WhatsApp, and you can share your booking-page link.',
           action: 'light_booking'
         },
         {
@@ -470,7 +470,7 @@ export const translations = {
         deliveryDesc: 'Sem intermediários ou taxas',
         bookingTitle: 'Agendamentos Online',
         bookingSub: 'Reservas 24/7',
-        bookingDesc: 'WhatsApp & SMS Automáticos',
+        bookingDesc: 'Contato pelo WhatsApp e link de agendamento',
         crmTitle: 'CRM & Integrações',
         crmSub: 'Auto-Sincronização',
         crmDesc: 'Pagamentos e Banco de Dados'
@@ -494,7 +494,7 @@ export const translations = {
       inquire: 'Consultar sobre este sistema',
       items: [
         { title: 'Sites & Portais Institucionais', desc: 'Sites de alta performance, landing pages e portais para clientes.', action: 'website' },
-        { title: 'Sistema Próprio de Agendamento', desc: 'Reservas diretas para clínicas, salões e profissionais autônomos.', action: 'light_booking' },
+        { title: 'Sistema Próprio de Agendamento', desc: 'Agendamento online para clínicas, salões e profissionais. O cliente pode iniciar uma conversa pelo WhatsApp, e você pode compartilhar o link da sua página de agendamento.', action: 'light_booking' },
         { title: 'Plataforma DeliveryHub', desc: 'Pedidos online diretos e despacho de entregas sem taxa por pedido.', action: 'deliveryhub' },
         { title: 'Sistemas para Gastronomia', desc: 'Cardápio digital, controle de mesas e retenção direta de clientes.', action: 'deliveryhub' },
         { title: 'Ordens de Serviço e Reparos', desc: 'Acompanhamento de ordens e manutenções para oficinas e suporte técnico.', action: 'automation' },
@@ -657,7 +657,7 @@ export const translations = {
         deliveryDesc: 'Sin intermediarios ni tasas',
         bookingTitle: 'Reservas Online',
         bookingSub: 'Citas 24/7',
-        bookingDesc: 'WhatsApp & SMS Automáticos',
+        bookingDesc: 'Contato pelo WhatsApp e link de agendamento',
         crmTitle: 'CRM & Integraciones',
         crmSub: 'Auto-Sincronización',
         crmDesc: 'Pagos y Bases de Datos'
@@ -681,7 +681,7 @@ export const translations = {
       inquire: 'Consultar sobre el sistema',
       items: [
         { title: 'Sitios Web y Portales Corporativos', desc: 'Sitios de alto rendimiento, landing pages y portales para clientes.', action: 'website' },
-        { title: 'Sistema Privado de Reservas', desc: 'Citas directas para salones, clínicas y profesionales independientes.', action: 'light_booking' },
+        { title: 'Sistema Privado de Reservas', desc: 'Reservas online para salones, clínicas y profesionales. Los clientes pueden abrir una conversación por WhatsApp y tú puedes compartir el enlace de tu página de reservas.', action: 'light_booking' },
         { title: 'Plataforma DeliveryHub', desc: 'Pedidos directos online y coordinación de envíos sin comisiones por pedido.', action: 'deliveryhub' },
         { title: 'Sistemas para Restauración', desc: 'Menú digital, control de pedidos y fidelización directa de clientes.', action: 'deliveryhub' },
         { title: 'Órdenes de Trabajo y Servicio', desc: 'Seguimiento de reparaciones y tareas para talleres y soporte técnico.', action: 'automation' },
