@@ -48,7 +48,7 @@ export const translations = {
         deliveryDesc: 'Bez pośredników i prowizji',
         bookingTitle: 'Rezerwacje Online',
         bookingSub: '24/7 Zapisy Klientów',
-        bookingDesc: 'Automatyczne SMS & WhatsApp',
+        bookingDesc: 'Kontakt przez WhatsApp i link do rezerwacji',
         crmTitle: 'CRM & Integracje',
         crmSub: 'Auto-Synchronizacja',
         crmDesc: 'Płatności i bazy danych'
@@ -112,7 +112,7 @@ export const translations = {
         { title: 'Winiarnie, Adegas i Sklepy Specjalistyczne', desc: 'Katalog produktów, zarządzanie dostawcami i automatyzacja sprzedaży.' },
         { title: 'Kawiarnie i Piekarnie', desc: 'Błyskawiczna sprzedaż przy kasie i kontrola dziennego utargu.' },
         { title: 'Sklepy Całodobowe & Convenience', desc: 'Skanowanie kodów, praca w trybie offline i szybkie uzupełnianie braków.' },
-        { title: 'Gabinety, Salony i Trenerzy', desc: 'Prywatny kalendarz rezerwacji, płatności online i przypomnienia SMS/WhatsApp.' },
+        { title: 'Gabinety, Salony i Trenerzy', desc: 'Prywatny kalendarz rezerwacji, płatności online i bezpośredni kontakt przez WhatsApp.' },
       ]
     },
     wizard: {
@@ -136,7 +136,7 @@ export const translations = {
       ],
       goals: [
         { id: 'zero_commission', title: 'Wyeliminowanie wysokich prowizji portali', desc: 'Przyjmuj zamówienia lub rezerwacje bezpośrednio, nie oddając 20% pośrednikom.' },
-        { id: 'automation', title: 'Automatyzacja żmudnych zadań i wiadomości', desc: 'Oszczędzaj czas na ręcznym odpisywaniu, formularzach i powiadomieniach.' },
+        { id: 'automation', title: 'Automatyzacja żmudnych zadań i wiadomości', desc: 'Oszczędzaj czas, porządkując rezerwacje i udostępniając klientom link do kalendarza.' },
         { id: 'brand', title: 'Wzmocnienie wizerunku i większa konwersja', desc: 'Pozyskuj więcej płacących klientów dzięki nowoczesnej i szybkiej stronie.' },
       ]
     },
@@ -323,7 +323,7 @@ export const translations = {
         { title: 'Wine Shops & Adegas', desc: 'Stock control by category, supplier management, and POS.' },
         { title: 'Cafes & Bakeries', desc: 'Quick counter service, split bills, and daily cash flow.' },
         { title: 'Convenience Stores', desc: 'Barcode scanning, offline resilience, and fast restocking.' },
-        { title: 'Service Providers & Salons', desc: 'Private booking portals, client intake, and automated reminders.' },
+        { title: 'Service Providers & Salons', desc: 'Private booking portals, client intake, and direct WhatsApp contact.' },
       ]
     },
     wizard: {
@@ -347,7 +347,7 @@ export const translations = {
       ],
       goals: [
         { id: 'zero_commission', title: 'Eliminate High Platform Commissions', desc: 'Take direct orders or bookings without losing 20% to aggregators.' },
-        { id: 'automation', title: 'Automate Manual Tasks & Follow-ups', desc: 'Save hours on repetitive admin, forms, WhatsApp notifications, and spreadsheets.' },
+        { id: 'automation', title: 'Automate Manual Tasks & Follow-ups', desc: 'Save time organizing bookings and sharing your booking link with clients.' },
         { id: 'brand', title: 'Upgrade Professional Web Presence', desc: 'Convert more visitors into paying clients with a high-performance modern website.' },
       ]
     },
@@ -510,7 +510,7 @@ export const translations = {
         { title: 'Adegas & Bebidas', desc: 'Controle por categorias, fornecedores e vendas rápidas.' },
         { title: 'Cafés & Padarias', desc: 'Atendimento ágil no balcão e fechamento de caixa diário.' },
         { title: 'Conveniências', desc: 'Leitura de código de barras e operação offline estável.' },
-        { title: 'Clínicas, Salões & Coaches', desc: 'Agendamento privado, pagamentos e lembretes automáticos.' },
+        { title: 'Clínicas, Salões & Coaches', desc: 'Agendamento online, pagamentos e contato direto pelo WhatsApp.' },
       ]
     },
     wizard: {
@@ -721,7 +721,7 @@ export const translations = {
       ],
       goals: [
         { id: 'zero_commission', title: 'Eliminar Altas Comisiones de Plataformas', desc: 'Recibe pedidos o citas directamente sin ceder el 20% a intermediarios.' },
-        { id: 'automation', title: 'Automatizar Tareas Repetitivas', desc: 'Ahorra horas en gestión manual, hojas de cálculo y confirmaciones.' },
+        { id: 'automation', title: 'Automatizar Tareas Repetitivas', desc: 'Ahorra tiempo organizando reservas y compartiendo enlaces de agenda con tus clientes.' },
         { id: 'brand', title: 'Elevar la Presencia y Conversión Web', desc: 'Convierte más visitas en clientes reales con una web moderna y rápida.' },
       ]
     },
