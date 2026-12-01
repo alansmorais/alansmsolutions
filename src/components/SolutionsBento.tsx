@@ -145,18 +145,15 @@ export const SolutionsBento: React.FC<SolutionsBentoProps> = ({ currentLang, the
                       <span>{detailsLabels[currentLang] || detailsLabels.pl}</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                     </button>
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onOpenContact(item.action, 'custom_quote');
-                      }}
-                      className={`text-[11px] font-semibold transition-colors ${
-                        isDark ? 'text-slate-400 hover:text-white' : 'text-slate-500 hover:text-slate-950'
-                      }`}
-                    >
-                      {t.inquire}
-                    </button>
+                    {idx === 1 ? (
+                      <a href="https://alansm-booking-preview.pages.dev/?register=1" target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()} className="text-[11px] font-bold text-blue-500 hover:text-blue-600 whitespace-nowrap">
+                        {currentLang === 'pl' ? '7 dni za darmo' : currentLang === 'en' ? 'Start 7-day free trial' : currentLang === 'es' ? '7 días gratis' : '7 dias grátis'}
+                      </a>
+                    ) : (
+                      <button type="button" onClick={(e) => { e.stopPropagation(); onOpenContact(item.action, 'custom_quote'); }} className={`text-[11px] font-semibold transition-colors ${isDark ? 'text-slate-400 hover:text-white' : 'text-slate-500 hover:text-slate-950'}`}>
+                        {t.inquire}
+                      </button>
+                    )}
                   </div>
                 ) : (
                   <button

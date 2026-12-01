@@ -396,7 +396,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
     pl: {
       badge: "Niezależne Rezerwacje",
       title: "Prywatny System Rezerwacji",
-      description: "Odzyskaj pełną kontrolę nad swoim kalendarzem, wyeliminuj prowizje portali i zaoferuj swoim klientom luksusowe doświadczenie rezerwacji bezpośrednich. Budujemy szyte na miarę systemy rezerwacji online zintegrowane z powiadomieniami SMS/WhatsApp, płatnościami online i bezpieczną bazą danych.",
+      description: "Odzyskaj pełną kontrolę nad swoim kalendarzem, wyeliminuj prowizje portali i zaoferuj swoim klientom luksusowe doświadczenie rezerwacji bezpośrednich. Budujemy systemy rezerwacji online z bezpośrednim kontaktem przez WhatsApp, udostępnianiem linku do rezerwacji i bezpieczną bazą danych.",
       heroImage: "https://images.unsplash.com/photo-1506784365847-bbad939e9335?q=80&w=1200&auto=format&fit=crop",
       featuresTitle: "Standard Technologiczny Systemu Rezerwacji",
       features: [
@@ -425,7 +425,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
       processSteps: [
         { step: "01", title: "Analiza Ścieżki Klienta", desc: "Analizujemy Twoje usługi, cennik i procedury rezerwacyjne, aby dopasować UX." },
         { step: "02", title: "Projekt i Integracja Bramki", desc: "Projektujemy unikalny kalendarz i łączymy go z systemami płatności (Stripe/PayPal)." },
-        { step: "03", title: "Automatyzacja SMS i WhatsApp", desc: "Konfigurujemy natychmiastowe przypomnienia o wizytach, redukując nieobecności klientów o 90%." },
+        { step: "03", title: "Kontakt i link do rezerwacji", desc: "Klienci mogą przejść do rozmowy WhatsApp, a firma udostępnia własny link do rezerwacji." },
         { step: "04", title: "Wdrożenie i Szkolenie", desc: "Uruchamiamy Twój niezależny system na chmurze i przekazujemy prosty panel zarządzania." }
       ],
       packagesTitle: "Warianty Wdrożenia Systemu",
@@ -482,7 +482,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
     en: {
       badge: "Direct Reservations",
       title: "Private Booking System",
-      description: "Regain absolute control of your schedule, eliminate high commission portals, and offer your clients a premium direct booking experience. We engineer custom online booking calendars integrated with automated SMS/WhatsApp reminders, direct checkouts, and secure CRM tools.",
+      description: "Regain absolute control of your schedule, eliminate high commission portals, and offer your clients a premium direct booking experience. We provide online booking calendars with direct WhatsApp contact, shareable booking-page links, and secure business data.",
       heroImage: "https://images.unsplash.com/photo-1506784365847-bbad939e9335?q=80&w=1200&auto=format&fit=crop",
       featuresTitle: "Technical Standards of Our Booking System",
       features: [
@@ -511,7 +511,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
       processSteps: [
         { step: "01", title: "UX Strategy & Mapping", desc: "We analyze your service structure, cancellation policy, and client journey." },
         { step: "02", title: "Calendar Engineering", desc: "We build your custom direct booking calendar and integrate safe payment processors." },
-        { step: "03", title: "Messaging Automation", desc: "We configure SMS & email triggers to reduce no-shows by up to 90%." },
+        { step: "03", title: "WhatsApp & Booking Link", desc: "Customers can open a direct WhatsApp conversation, while your business shares its booking-page link." },
         { step: "04", title: "Launch & Empowerment", desc: "We deploy the platform to lightning-fast cloud servers and train you on managing it." }
       ],
       packagesTitle: "Flexible Implementation Plans",
@@ -568,7 +568,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
     br: {
       badge: "Reservas Diretas",
       title: "Sistema Privado de Reservas",
-      description: "Recupere o controle total da sua agenda, elimine as comissões de aplicativos intermediários e ofereça aos seus clientes uma experiência VIP de agendamento direto. Desenvolvemos motores de reservas online sob medida, com notificações automáticas via WhatsApp/SMS, checkout de pagamento integrado e banco de dados seguro.",
+      description: "Recupere o controle total da sua agenda, elimine as comissões de aplicativos intermediários e ofereça aos seus clientes uma experiência VIP de agendamento direto. Oferecemos uma agenda online com acesso direto ao WhatsApp, link de agendamento compartilhável e dados empresariais protegidos.",
       heroImage: "https://images.unsplash.com/photo-1506784365847-bbad939e9335?q=80&w=1200&auto=format&fit=crop",
       featuresTitle: "Diferenciais Técnicos do Nosso Sistema de Reservas",
       features: [
@@ -597,7 +597,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
       processSteps: [
         { step: "01", title: "Mapeamento e Fluxo", desc: "Analisamos seus serviços, regras de cancelamento e jornada de conversão do cliente." },
         { step: "02", title: "Desenvolvimento e Pagamentos", desc: "Construímos o calendário personalizado e integramos gateway de pagamentos seguro." },
-        { step: "03", title: "Automação WhatsApp/SMS", desc: "Disparamos lembretes automáticos pré-agendados para reduzir faltas em até 90%." },
+        { step: "03", title: "WhatsApp e link de agendamento", desc: "O cliente pode abrir uma conversa direta no WhatsApp e a empresa pode compartilhar o link da agenda." },
         { step: "04", title: "Lançamento e Painel", desc: "Ativamos sua plataforma na nuvem rápida CDN e entregamos painel administrativo intuitivo." }
       ],
       packagesTitle: "Opções de Implementação",
@@ -654,7 +654,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
     es: {
       badge: "Reservas Directas",
       title: "Sistema Privado de Reservas",
-      description: "Recupera el control absoluto de tu agenda, elimina las altas comisiones de las aplicaciones intermediarias y ofrece a tus clientes una experiencia de reservas directa y prémium. Diseñamos sistemas de reserva online a medida integrados con recordatorios automatizados de WhatsApp/SMS, pasarelas de pago y base de datos privada.",
+      description: "Recupera el control absoluto de tu agenda, elimina las altas comisiones de las aplicaciones intermediarias y ofrece a tus clientes una experiencia de reservas directa y prémium. Ofrecemos agendas online con acceso directo a WhatsApp, enlaces de reserva compartibles y datos empresariales protegidos.",
       heroImage: "https://images.unsplash.com/photo-1506784365847-bbad939e9335?q=80&w=1200&auto=format&fit=crop",
       featuresTitle: "Características de Nuestro Sistema de Reservas",
       features: [
@@ -683,7 +683,7 @@ const SOLUTION_DATA: Record<string, Record<Language, SolutionContent>> = {
       processSteps: [
         { step: "01", title: "Análisis de Experiencia (UX)", desc: "Analizamos tu cartera de servicios, horarios y políticas de cancelación para un diseño óptimo." },
         { step: "02", title: "Estructuración y Pagos", desc: "Diseñamos el calendario interactivo a medida e integramos pasarelas de pago seguras." },
-        { step: "03", title: "Automatización SMS/WhatsApp", desc: "Configuramos alertas de proximidad automáticas para reducir el absentismo en un 90%." },
+        { step: "03", title: "WhatsApp y enlace de reservas", desc: "El cliente puede abrir una conversación directa por WhatsApp y la empresa compartir su enlace de reservas." },
         { step: "04", title: "Puesta en Marcha", desc: "Instalamos tu sistema en servidores CDN hiperrápidos y te formamos en su administración sencilla." }
       ],
       packagesTitle: "Planes Disponibles",
@@ -2719,14 +2719,17 @@ export const SolutionDetailView: React.FC<SolutionDetailViewProps> = ({
           {data.ctaDesc}
         </p>
 
-        <button
-          type="button"
-          onClick={() => onOpenContact('business_website', 'custom_quote')}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 hover:scale-[1.01] transition-all relative z-10 shadow-sm"
-        >
-          {data.ctaBtn}
-          <ArrowRight className="w-4 h-4" />
-        </button>
+        {solutionId === 'booking' ? (
+          <a href="https://alansm-booking-preview.pages.dev/?register=1" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 hover:scale-[1.01] transition-all relative z-10 shadow-sm">
+            {currentLang === 'pl' ? 'Rozpocznij 7 dni za darmo' : currentLang === 'en' ? 'Start your 7-day free trial' : currentLang === 'es' ? 'Empieza 7 días gratis' : 'Começar teste grátis por 7 dias'}
+            <ArrowRight className="w-4 h-4" />
+          </a>
+        ) : (
+          <button type="button" onClick={() => onOpenContact('business_website', 'custom_quote')} className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 hover:scale-[1.01] transition-all relative z-10 shadow-sm">
+            {data.ctaBtn}
+            <ArrowRight className="w-4 h-4" />
+          </button>
+        )}
       </section>
     </article>
   );
