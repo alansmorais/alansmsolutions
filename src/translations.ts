@@ -48,7 +48,7 @@ export const translations = {
         deliveryDesc: 'Bez pośredników i prowizji',
         bookingTitle: 'Rezerwacje Online',
         bookingSub: '24/7 Zapisy Klientów',
-        bookingDesc: 'Automatyczne SMS & WhatsApp',
+        bookingDesc: 'Kontakt przez WhatsApp i link do rezerwacji',
         crmTitle: 'CRM & Integracje',
         crmSub: 'Auto-Synchronizacja',
         crmDesc: 'Płatności i bazy danych'
@@ -78,7 +78,7 @@ export const translations = {
         },
         {
           title: 'Prywatny System Rezerwacji',
-          desc: 'Niezależne zapisy online dla salonów, klinik, dietetyków i ekspertów.',
+          desc: 'Rezerwacje online dla salonów, klinik i specjalistów. Klienci mogą przejść do WhatsApp, a Ty możesz udostępniać link do swojej strony rezerwacji.',
           action: 'light_booking'
         },
         {
@@ -112,7 +112,7 @@ export const translations = {
         { title: 'Winiarnie, Adegas i Sklepy Specjalistyczne', desc: 'Katalog produktów, zarządzanie dostawcami i automatyzacja sprzedaży.' },
         { title: 'Kawiarnie i Piekarnie', desc: 'Błyskawiczna sprzedaż przy kasie i kontrola dziennego utargu.' },
         { title: 'Sklepy Całodobowe & Convenience', desc: 'Skanowanie kodów, praca w trybie offline i szybkie uzupełnianie braków.' },
-        { title: 'Gabinety, Salony i Trenerzy', desc: 'Prywatny kalendarz rezerwacji, płatności online i przypomnienia SMS/WhatsApp.' },
+        { title: 'Gabinety, Salony i Trenerzy', desc: 'Prywatny kalendarz rezerwacji, płatności online i bezpośredni kontakt przez WhatsApp.' },
       ]
     },
     wizard: {
@@ -136,7 +136,7 @@ export const translations = {
       ],
       goals: [
         { id: 'zero_commission', title: 'Wyeliminowanie wysokich prowizji portali', desc: 'Przyjmuj zamówienia lub rezerwacje bezpośrednio, nie oddając 20% pośrednikom.' },
-        { id: 'automation', title: 'Automatyzacja żmudnych zadań i wiadomości', desc: 'Oszczędzaj czas na ręcznym odpisywaniu, formularzach i powiadomieniach.' },
+        { id: 'automation', title: 'Automatyzacja żmudnych zadań i wiadomości', desc: 'Oszczędzaj czas, porządkując rezerwacje i udostępniając klientom link do kalendarza.' },
         { id: 'brand', title: 'Wzmocnienie wizerunku i większa konwersja', desc: 'Pozyskuj więcej płacących klientów dzięki nowoczesnej i szybkiej stronie.' },
       ]
     },
@@ -259,7 +259,7 @@ export const translations = {
         deliveryDesc: 'No intermediaries or fees',
         bookingTitle: 'Online Bookings',
         bookingSub: '24/7 Client Scheduling',
-        bookingDesc: 'Automated SMS & WhatsApp',
+        bookingDesc: 'WhatsApp contact and booking links',
         crmTitle: 'CRM & Integrations',
         crmSub: 'Auto-Synchronization',
         crmDesc: 'Payments and Databases'
@@ -289,7 +289,7 @@ export const translations = {
         },
         {
           title: 'Private Booking System',
-          desc: 'Direct reservations and scheduling for salons, clinics, and service professionals.',
+          desc: 'Online booking for salons, clinics, and service professionals. Clients can continue to WhatsApp, and you can share your booking-page link.',
           action: 'light_booking'
         },
         {
@@ -323,7 +323,7 @@ export const translations = {
         { title: 'Wine Shops & Adegas', desc: 'Stock control by category, supplier management, and POS.' },
         { title: 'Cafes & Bakeries', desc: 'Quick counter service, split bills, and daily cash flow.' },
         { title: 'Convenience Stores', desc: 'Barcode scanning, offline resilience, and fast restocking.' },
-        { title: 'Service Providers & Salons', desc: 'Private booking portals, client intake, and automated reminders.' },
+        { title: 'Service Providers & Salons', desc: 'Private booking portals, client intake, and direct WhatsApp contact.' },
       ]
     },
     wizard: {
@@ -347,7 +347,7 @@ export const translations = {
       ],
       goals: [
         { id: 'zero_commission', title: 'Eliminate High Platform Commissions', desc: 'Take direct orders or bookings without losing 20% to aggregators.' },
-        { id: 'automation', title: 'Automate Manual Tasks & Follow-ups', desc: 'Save hours on repetitive admin, forms, WhatsApp notifications, and spreadsheets.' },
+        { id: 'automation', title: 'Automate Manual Tasks & Follow-ups', desc: 'Save time organizing bookings and sharing your booking link with clients.' },
         { id: 'brand', title: 'Upgrade Professional Web Presence', desc: 'Convert more visitors into paying clients with a high-performance modern website.' },
       ]
     },
@@ -470,7 +470,7 @@ export const translations = {
         deliveryDesc: 'Sem intermediários ou taxas',
         bookingTitle: 'Agendamentos Online',
         bookingSub: 'Reservas 24/7',
-        bookingDesc: 'WhatsApp & SMS Automáticos',
+        bookingDesc: 'Contato pelo WhatsApp e link de agendamento',
         crmTitle: 'CRM & Integrações',
         crmSub: 'Auto-Sincronização',
         crmDesc: 'Pagamentos e Banco de Dados'
@@ -494,7 +494,7 @@ export const translations = {
       inquire: 'Consultar sobre este sistema',
       items: [
         { title: 'Sites & Portais Institucionais', desc: 'Sites de alta performance, landing pages e portais para clientes.', action: 'website' },
-        { title: 'Sistema Próprio de Agendamento', desc: 'Reservas diretas para clínicas, salões e profissionais autônomos.', action: 'light_booking' },
+        { title: 'Sistema Próprio de Agendamento', desc: 'Agendamento online para clínicas, salões e profissionais. O cliente pode iniciar uma conversa pelo WhatsApp, e você pode compartilhar o link da sua página de agendamento.', action: 'light_booking' },
         { title: 'Plataforma DeliveryHub', desc: 'Pedidos online diretos e despacho de entregas sem taxa por pedido.', action: 'deliveryhub' },
         { title: 'Sistemas para Gastronomia', desc: 'Cardápio digital, controle de mesas e retenção direta de clientes.', action: 'deliveryhub' },
         { title: 'Ordens de Serviço e Reparos', desc: 'Acompanhamento de ordens e manutenções para oficinas e suporte técnico.', action: 'automation' },
@@ -510,7 +510,7 @@ export const translations = {
         { title: 'Adegas & Bebidas', desc: 'Controle por categorias, fornecedores e vendas rápidas.' },
         { title: 'Cafés & Padarias', desc: 'Atendimento ágil no balcão e fechamento de caixa diário.' },
         { title: 'Conveniências', desc: 'Leitura de código de barras e operação offline estável.' },
-        { title: 'Clínicas, Salões & Coaches', desc: 'Agendamento privado, pagamentos e lembretes automáticos.' },
+        { title: 'Clínicas, Salões & Coaches', desc: 'Agendamento online, pagamentos e contato direto pelo WhatsApp.' },
       ]
     },
     wizard: {
@@ -657,7 +657,7 @@ export const translations = {
         deliveryDesc: 'Sin intermediarios ni tasas',
         bookingTitle: 'Reservas Online',
         bookingSub: 'Citas 24/7',
-        bookingDesc: 'WhatsApp & SMS Automáticos',
+        bookingDesc: 'Contato pelo WhatsApp e link de agendamento',
         crmTitle: 'CRM & Integraciones',
         crmSub: 'Auto-Sincronización',
         crmDesc: 'Pagos y Bases de Datos'
@@ -681,7 +681,7 @@ export const translations = {
       inquire: 'Consultar sobre el sistema',
       items: [
         { title: 'Sitios Web y Portales Corporativos', desc: 'Sitios de alto rendimiento, landing pages y portales para clientes.', action: 'website' },
-        { title: 'Sistema Privado de Reservas', desc: 'Citas directas para salones, clínicas y profesionales independientes.', action: 'light_booking' },
+        { title: 'Sistema Privado de Reservas', desc: 'Reservas online para salones, clínicas y profesionales. Los clientes pueden abrir una conversación por WhatsApp y tú puedes compartir el enlace de tu página de reservas.', action: 'light_booking' },
         { title: 'Plataforma DeliveryHub', desc: 'Pedidos directos online y coordinación de envíos sin comisiones por pedido.', action: 'deliveryhub' },
         { title: 'Sistemas para Restauración', desc: 'Menú digital, control de pedidos y fidelización directa de clientes.', action: 'deliveryhub' },
         { title: 'Órdenes de Trabajo y Servicio', desc: 'Seguimiento de reparaciones y tareas para talleres y soporte técnico.', action: 'automation' },
@@ -721,7 +721,7 @@ export const translations = {
       ],
       goals: [
         { id: 'zero_commission', title: 'Eliminar Altas Comisiones de Plataformas', desc: 'Recibe pedidos o citas directamente sin ceder el 20% a intermediarios.' },
-        { id: 'automation', title: 'Automatizar Tareas Repetitivas', desc: 'Ahorra horas en gestión manual, hojas de cálculo y confirmaciones.' },
+        { id: 'automation', title: 'Automatizar Tareas Repetitivas', desc: 'Ahorra tiempo organizando reservas y compartiendo enlaces de agenda con tus clientes.' },
         { id: 'brand', title: 'Elevar la Presencia y Conversión Web', desc: 'Convierte más visitas en clientes reales con una web moderna y rápida.' },
       ]
     },
